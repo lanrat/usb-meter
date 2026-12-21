@@ -278,14 +278,17 @@ function initPlot() {
         displaylogo: false,
         responsive: true,
     };
-    const traces = graphSeries.map(s => { var _a; return ({
-        name: s.name,
-        y: [],
-        x: [],
-        mode: 'lines',
-        line: { color: cssVar(s.color) },
-        visible: (_a = s.visible) !== null && _a !== void 0 ? _a : true,
-    }); });
+    const traces = graphSeries.map(s => {
+        var _a;
+        return ({
+            name: s.name,
+            y: [],
+            x: [],
+            mode: 'lines',
+            line: { color: cssVar(s.color) },
+            visible: (_a = s.visible) !== null && _a !== void 0 ? _a : true,
+        });
+    });
     Plotly.newPlot(graphDiv, traces, layout, config);
     Plotly.relayout(graphDiv, graphThemeColors());
 }
