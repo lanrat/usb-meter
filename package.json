@@ -3,7 +3,7 @@
     "build": "tsc"
   },
   "devDependencies": {
-    "@types/plotly.js": "^3.0.15",
+    "@types/plotly.js": "^3.0.16",
     "@types/web-bluetooth": "^0.0.22",
     "typescript": "^7.1.2"
   }
